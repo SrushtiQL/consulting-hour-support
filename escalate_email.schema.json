@@ -1,0 +1,17 @@
+{
+  "name": "escalate_email",
+  "description": "Escalate the issue to the manager by sending an email.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "message": {
+        "type": "string",
+        "description": "The message describing the issue that requires escalation."
+      }
+    },
+    "required": ["message"]
+  },
+  "output_schema": {
+    "type": "string"
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "ticket_id": "ESC-20251121021151",
+    "timestamp": "2025-11-21T02:11:51.765548",
+    "user_query": "I can't connect to the SAP HANA database. I keep getting timeout errors.",
+    "conversation_history": [
+      {
+        "role": "user",
+        "content": "I need help connecting to the SAP HANA database"
+      },
+      {
+        "role": "assistant",
+        "content": "I can help you with that. Let me ask some questions first..."
+      },
+      {
+        "role": "user",
+        "content": "The connection times out after 30 seconds"
+      },
+      {
+        "role": "assistant",
+        "content": "Let's check your connection string..."
+      },
+      {
+        "role": "user",
+        "content": "I've verified the connection string is correct"
+      },
+      {
+        "role": "assistant",
+        "content": "Let me help you check network connectivity..."
+      }
+    ],
+    "issue_summary": "Database connection failure after multiple troubleshooting attempts",
+    "attempted_solutions": [
+      "Verified connection string format",
+      "Checked network connectivity using ping",
+      "Tested database credentials",
+      "Reviewed firewall settings"
+    ],
+    "reason_for_escalation": "Issue requires infrastructure team to check SAP HANA server status and firewall rules. User has tried standard troubleshooting steps without success.",
+    "priority": "high",
+    "category": "infrastructure",
+    "manager_email": "srushtiivp@gmail.com",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "ESC-20251121021230",
+    "timestamp": "2025-11-21T02:12:30.129155",
+    "user_query": "yes",
+    "conversation_history": [
+      {
+        "role": "user",
+        "content": "yes"
+      },
+      {
+        "role": "assistant",
+        "content": "I'll help you with this issue..."
+      }
+    ],
+    "issue_summary": "no",
+    "attempted_solutions": [
+      "Initial troubleshooting completed"
+    ],
+    "reason_for_escalation": "yes",
+    "priority": "low",
+    "category": "technical",
+    "manager_email": "srushtiivp@gmail.com",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "ESC-20251121021344",
+    "timestamp": "2025-11-21T02:13:44.929671",
+    "user_query": "I can't connect to the SAP HANA database. I keep getting timeout errors.",
+    "conversation_history": [
+      {
+        "role": "user",
+        "content": "I need help connecting to the SAP HANA database"
+      },
+      {
+        "role": "assistant",
+        "content": "I can help you with that. Let me ask some questions first..."
+      },
+      {
+        "role": "user",
+        "content": "The connection times out after 30 seconds"
+      },
+      {
+        "role": "assistant",
+        "content": "Let's check your connection string..."
+      },
+      {
+        "role": "user",
+        "content": "I've verified the connection string is correct"
+      },
+      {
+        "role": "assistant",
+        "content": "Let me help you check network connectivity..."
+      }
+    ],
+    "issue_summary": "Database connection failure after multiple troubleshooting attempts",
+    "attempted_solutions": [
+      "Verified connection string format",
+      "Checked network connectivity using ping",
+      "Tested database credentials",
+      "Reviewed firewall settings"
+    ],
+    "reason_for_escalation": "Issue requires infrastructure team to check SAP HANA server status and firewall rules. User has tried standard troubleshooting steps without success.",
+    "priority": "high",
+    "category": "infrastructure",
+    "manager_email": "srushtiivp@gmail.com",
+    "status": "pending"
+  }
+]
